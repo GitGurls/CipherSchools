@@ -1,0 +1,211 @@
+// @use "./variables" as *;
+// @use "./mixins" as *;
+
+
+// .assignment-page {
+//   min-height: 100vh;
+//   background: $background-gradient;
+//   padding: 40px 15px;
+
+//   &__card {
+//     background: white;
+//     border-radius: $card-radius;
+//     box-shadow: $shadow-light;
+//     padding: 20px;
+
+//     @include mobile {
+//       padding: 30px;
+//     }
+//   }
+
+//   &__title {
+//     font-size: 22px;
+//     margin-bottom: 10px;
+
+//     @include mobile {
+//       font-size: 28px;
+//     }
+//   }
+
+//   &__description {
+//     margin-bottom: 20px;
+//     color: #555;
+//   }
+
+//   &__editor {
+//     margin-top: 15px;
+//   }
+
+//   &__btn {
+//     margin-top: 20px;
+//     padding: 12px 24px;
+//     background-color: $primary-color;
+//     color: white;
+//     border: none;
+//     border-radius: 8px;
+//     cursor: pointer;
+
+//     &:disabled {
+//       background-color: #999;
+//       cursor: not-allowed;
+//     }
+//   }
+
+//   &__error {
+//     color: red;
+//     margin-top: 10px;
+//   }
+
+//   &__results {
+//     margin-top: 30px;
+//   }
+
+//   &__table {
+//     width: 100%;
+//     border-collapse: collapse;
+
+//     th, td {
+//       border: 1px solid #eee;
+//       padding: 8px;
+//     }
+
+//     th {
+//       background-color: #f2f4f7;
+//       text-align: left;
+//     }
+//   }
+
+//   &__empty {
+//     margin-top: 20px;
+//   }
+// }
+
+@use "./variables" as *;
+@use "./mixins" as *;
+
+.assignment-page {
+  min-height: 100vh;
+  background: $background-gradient;
+  padding: 40px 15px;
+
+  &__card {
+    background: white;
+    border-radius: $card-radius;
+    box-shadow: $shadow-light;
+    padding: 20px;
+
+    @include mobile {
+      padding: 30px;
+    }
+  }
+
+  &__title {
+    font-size: 22px;
+    margin-bottom: 10px;
+
+    @include mobile {
+      font-size: 28px;
+    }
+  }
+
+  &__description {
+    margin-bottom: 20px;
+    color: #555;
+  }
+
+  &__editor {
+    margin-top: 15px;
+  }
+
+  /* Button Wrapper (for Execute + Hint side by side) */
+  &__actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  &__btn {
+    padding: 12px 24px;
+    background-color: $primary-color;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    &:hover {
+      opacity: 0.9;
+    }
+
+    &:disabled {
+      background-color: #999;
+      cursor: not-allowed;
+    }
+  }
+
+  &__hint-btn {
+    padding: 12px 24px;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    &:hover {
+      opacity: 0.9;
+    }
+
+    &:disabled {
+      background-color: #999;
+      cursor: not-allowed;
+    }
+  }
+
+  &__hint {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f9fafb;
+    border-left: 4px solid $primary-color;
+    border-radius: 6px;
+
+    h4 {
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 0;
+      color: #333;
+    }
+  }
+
+  &__error {
+    color: red;
+    margin-top: 10px;
+  }
+
+  &__results {
+    margin-top: 30px;
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th,
+    td {
+      border: 1px solid #eee;
+      padding: 8px;
+    }
+
+    th {
+      background-color: #f2f4f7;
+      text-align: left;
+    }
+  }
+
+  &__empty {
+    margin-top: 20px;
+  }
+}
